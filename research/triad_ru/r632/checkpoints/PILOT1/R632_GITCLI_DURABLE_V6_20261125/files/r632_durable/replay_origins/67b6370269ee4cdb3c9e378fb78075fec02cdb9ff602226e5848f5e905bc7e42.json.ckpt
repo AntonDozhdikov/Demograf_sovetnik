@@ -1,0 +1,1 @@
+{"component": "LE_M", "frozen_state_sha": "66c1da6cdf56dce89d0e710d6f7a716daee0ad5216fef22958e64bf4013cd53e", "horizon": 1, "level": "region", "mae_gain": -0.16032842703445982, "n_pred": 17, "protocol": "ROLLING_TIME", "regional_blocks": 17, "status": "EXECUTED_INDEPENDENT_ORIGIN_RESELECTION", "train_cutoff": 2018, "year": 2020}
