@@ -1,0 +1,1 @@
+{"component": "LE_M", "frozen_state_sha": "6ae6aca8226874772e3ac1164328d5c616fd9eb3920b070df776f4c3b094a9b2", "horizon": 1, "level": "region", "mae_gain": 0.0, "n_pred": 12, "protocol": "CROSSED", "regional_blocks": 12, "status": "EXECUTED_INDEPENDENT_ORIGIN_RESELECTION", "train_cutoff": 2014, "year": 2016}
