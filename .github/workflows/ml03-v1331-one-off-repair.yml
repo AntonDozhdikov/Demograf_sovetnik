@@ -27,3 +27,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "fix(ml03): preserve municipal codes and reconcile publication manifests"
           git push origin HEAD:ml03-v1331-publication-qa-fix
+
+# Retry with normalized original receipt schema.
