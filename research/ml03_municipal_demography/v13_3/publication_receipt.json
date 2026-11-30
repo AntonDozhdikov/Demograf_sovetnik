@@ -16,7 +16,7 @@
   },
   "permanent_links": {
     "CITATION.cff": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/CITATION.cff",
-    "ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/main/research/ml03_municipal_demography/v13_3/ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx",
+    "ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/7adc09715827d0ca41457df1644f948be2793ce5/research/ml03_municipal_demography/v13_3/ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx",
     "README.md": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/README.md",
     "figures/01_добавочная_точность_и_интервалы.png": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/figures/01_добавочная_точность_и_интервалы.png",
     "figures/02_вклад_исключения_группы.png": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/figures/02_вклад_исключения_группы.png",
@@ -43,9 +43,9 @@
     "qa/heavy_local_acceptance.json": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/qa/heavy_local_acceptance.json",
     "qa/heavy_release_manifest.json": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/qa/heavy_release_manifest.json",
     "qa/qa_summary.json": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/qa/qa_summary.json",
-    "qa/sha256sums.txt": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/main/research/ml03_municipal_demography/v13_3/qa/sha256sums.txt",
-    "run_manifest.json": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/main/research/ml03_municipal_demography/v13_3/run_manifest.json",
-    "tables/article_table_index.json": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/main/research/ml03_municipal_demography/v13_3/tables/article_table_index.json",
+    "qa/sha256sums.txt": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/7adc09715827d0ca41457df1644f948be2793ce5/research/ml03_municipal_demography/v13_3/qa/sha256sums.txt",
+    "run_manifest.json": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/7adc09715827d0ca41457df1644f948be2793ce5/research/ml03_municipal_demography/v13_3/run_manifest.json",
+    "tables/article_table_index.json": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/7adc09715827d0ca41457df1644f948be2793ce5/research/ml03_municipal_demography/v13_3/tables/article_table_index.json",
     "tables/budget_share_qa.csv": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/tables/budget_share_qa.csv",
     "tables/cluster_aware_paired_contrasts.csv": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/tables/cluster_aware_paired_contrasts.csv",
     "tables/cluster_aware_test_metrics.csv": "https://github.com/AntonDozhdikov/Demograf_sovetnik/blob/f9bb22aa7f85ece8ffcdbfccd56eb819c35fbbc1/research/ml03_municipal_demography/v13_3/tables/cluster_aware_test_metrics.csv",
@@ -96,10 +96,14 @@
   "status": "PUBLISHED_COMPLETE",
   "verified_heavy_asset_count": 5,
   "version": "stage2-ml3-v13.3.1-archive-postrun-publish",
-  "correction_status": "PUBLICATION_INTEGRITY_PATCHED",
+  "correction_status": "PUBLISHED_COMPLETE_QA_PATCHED",
   "correction_note": "Excel entity IDs restored as eight-character strings; 43 CSV tables indexed; release URLs fixed.",
   "corrected_excel_sha256": "05325f20132c231902a1912d2448af465eac45f10cee3bbdfa3777dad4580ffd",
   "corrected_table_index_sha256": "b6df2f9f5e5d220ff657e59251f1bc2081956b11ac7e529fd6ecd223f66f930c",
   "corrected_run_manifest_sha256": "859acec7857439165ae11b1b1a41d39edb4b7e0cccb26d69406d88e55fe064ad",
-  "corrected_ledger_sha256": "af5d58fb64fe4c94926b4930faecbec87e23e2682be4ff62d3534758ee916c4d"
+  "corrected_ledger_sha256": "af5d58fb64fe4c94926b4930faecbec87e23e2682be4ff62d3534758ee916c4d",
+  "integrity_fix_commit_sha": "7adc09715827d0ca41457df1644f948be2793ce5",
+  "integrity_fix_commit_url": "https://github.com/AntonDozhdikov/Demograf_sovetnik/commit/7adc09715827d0ca41457df1644f948be2793ce5",
+  "latest_directory_permalink": "https://github.com/AntonDozhdikov/Demograf_sovetnik/tree/7adc09715827d0ca41457df1644f948be2793ce5/research/ml03_municipal_demography/v13_3",
+  "repo": "AntonDozhdikov/Demograf_sovetnik"
 }
