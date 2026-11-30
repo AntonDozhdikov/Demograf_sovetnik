@@ -1,0 +1,9 @@
+﻿target,type_id,status,n,n_features,reason
+migration_per_1000,S01,PASS,6970.0,3.0,
+migration_per_1000,S02,PASS,1514.0,3.0,
+migration_per_1000,S03,NOT_FEASIBLE_MODEL,,,INSUFFICIENT_FE_ROWS
+migration_per_1000,UNASSIGNED,NOT_FEASIBLE_GROUP_SUPPORT,1.0,0.0,
+population_change_pct,S01,PASS,6970.0,3.0,
+population_change_pct,S02,PASS,1514.0,3.0,
+population_change_pct,S03,NOT_FEASIBLE_MODEL,,,INSUFFICIENT_FE_ROWS
+population_change_pct,UNASSIGNED,NOT_FEASIBLE_GROUP_SUPPORT,1.0,0.0,

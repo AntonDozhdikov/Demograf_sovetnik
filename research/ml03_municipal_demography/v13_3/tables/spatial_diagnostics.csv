@@ -1,0 +1,2 @@
+﻿method,status,n_geocoded,n_exact,n_child_proxy,n_neighbors,moran_I,p_two_sided_permutation,historical_year,graph
+MORAN_I_KNN,PASS_EXPLORATORY,389,2,387,6,0.2670811745099614,0.002,2016,HAVERSINE_KNN_GEOMETRY_PROXY_NOT_MUNICIPAL_BOUNDARY_OR_ROAD

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the versioned GitHub commit and the accompanying peer-reviewed article when available."
+title: "ML-03 V13.3: Municipal demographic forecasting and typology"
+type: software
+repository-code: "https://github.com/AntonDozhdikov/Demograf_sovetnik"
+keywords:
+  - municipal demography
+  - population forecasting
+  - migration
+  - clustering
+  - panel regression

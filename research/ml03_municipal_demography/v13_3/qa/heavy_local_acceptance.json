@@ -1,0 +1,26 @@
+{
+  "version": "V13.3.1-archive",
+  "root_manifest_sha256": "a7f9273182dce09256123b82f817b5eff2c55bb1c26fb1cffd5470a2f88ee5ee",
+  "archive_verified_files": 244,
+  "parquet": {
+    "status": "PASS",
+    "rows": 3645395,
+    "groups": 1704,
+    "sha256": "8da9b4ffca6efce32776a550ce28658da4b65206058947537cf166f4627a1a64"
+  },
+  "models": {
+    "status": "PASS",
+    "files": 72,
+    "sha256_verified": 72,
+    "unpickled": 72
+  },
+  "hierarchy_supplement": "ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx",
+  "hierarchy_export_status": "XLSX_SUPPLEMENT_READY_OOXML",
+  "new_figures": [
+    "fig_14_migration_per_1000_h1.png",
+    "fig_14_migration_per_1000_h3.png",
+    "fig_14_population_change_pct_h1.png",
+    "fig_14_population_change_pct_h3.png"
+  ],
+  "time_utc": "2026-11-30T11:40:59.678948+00:00"
+}

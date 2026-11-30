@@ -1,0 +1,37 @@
+{
+  "version": "stage2-ml3-v13.3.1-archive-postrun-publish",
+  "repo": "AntonDozhdikov/Demograf_sovetnik",
+  "github_folder": "research/ml03_municipal_demography/v13_3",
+  "release_tag": "ml03-v13.3-88adc2ea13791c60",
+  "asset_count": 5,
+  "model_files": 72,
+  "files": [
+    {
+      "name": "ML03_V13_3_test_predictions.parquet",
+      "bytes": 99606776,
+      "sha256": "8da9b4ffca6efce32776a550ce28658da4b65206058947537cf166f4627a1a64"
+    },
+    {
+      "name": "ML03_V13_3_analysis_panel.parquet",
+      "bytes": 3653555,
+      "sha256": "df7b477e385dbe0fd0abbd664e179b48fd0f26f76caf0e333379f33281bc0310"
+    },
+    {
+      "name": "ML03_V13_3_forecast_panel.parquet",
+      "bytes": 5766033,
+      "sha256": "9ae6de54311189f90e36da58a43bdc9427b63c319944a0af650a7c18b4668666"
+    },
+    {
+      "name": "ML03_V13_3_full_results.xlsx",
+      "bytes": 1995177,
+      "sha256": "a777ce8775760a2b8a142f771dd6ba03bba4f555ea8859e91d358052b88fab30"
+    },
+    {
+      "name": "ML03_V13_3_models.tar",
+      "bytes": 92252160,
+      "sha256": "f3e009a262e87840e0bcaddf1c227551ed0ec27c5ea083e9f1506c46ad58c29c"
+    }
+  ],
+  "release_url": "https://github.com/AntonDozhdikov/Demograf_sovetnik/releases/tag/ml03-v13.3-88adc2ea13791c60",
+  "note": "GitHub Releases, immutable-by-policy tag; sha256/size verified; raw source assets excluded"
+}

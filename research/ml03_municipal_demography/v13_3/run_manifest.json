@@ -1,0 +1,406 @@
+{
+  "version": "stage2-ml3-v13.3.1-archive-postrun-publish",
+  "source_sha": "58473f995440daac295ca32532959f101bfa14ea",
+  "source_run_manifest_sha256": "a7f9273182dce09256123b82f817b5eff2c55bb1c26fb1cffd5470a2f88ee5ee",
+  "forecast_rows_verified": 3645395,
+  "models_verified": 72,
+  "heavy_release_manifest": {
+    "version": "stage2-ml3-v13.3.1-archive-postrun-publish",
+    "repo": "AntonDozhdikov/Demograf_sovetnik",
+    "github_folder": "research/ml03_municipal_demography/v13_3",
+    "release_tag": "ml03-v13.3-88adc2ea13791c60",
+    "asset_count": 5,
+    "model_files": 72,
+    "files": [
+      {
+        "name": "ML03_V13_3_test_predictions.parquet",
+        "bytes": 99606776,
+        "sha256": "8da9b4ffca6efce32776a550ce28658da4b65206058947537cf166f4627a1a64"
+      },
+      {
+        "name": "ML03_V13_3_analysis_panel.parquet",
+        "bytes": 3653555,
+        "sha256": "df7b477e385dbe0fd0abbd664e179b48fd0f26f76caf0e333379f33281bc0310"
+      },
+      {
+        "name": "ML03_V13_3_forecast_panel.parquet",
+        "bytes": 5766033,
+        "sha256": "9ae6de54311189f90e36da58a43bdc9427b63c319944a0af650a7c18b4668666"
+      },
+      {
+        "name": "ML03_V13_3_full_results.xlsx",
+        "bytes": 1995177,
+        "sha256": "a777ce8775760a2b8a142f771dd6ba03bba4f555ea8859e91d358052b88fab30"
+      },
+      {
+        "name": "ML03_V13_3_models.tar",
+        "bytes": 92252160,
+        "sha256": "f3e009a262e87840e0bcaddf1c227551ed0ec27c5ea083e9f1506c46ad58c29c"
+      }
+    ],
+    "release_url": "https://github.com/AntonDozhdikov/Demograf_sovetnik/releases/tag/ml03-v13.3-88adc2ea13791c60",
+    "note": "GitHub Releases, immutable-by-policy tag; sha256/size verified; raw source assets excluded"
+  },
+  "files": [
+    {
+      "path": "research/ml03_municipal_demography/v13_3/CITATION.cff",
+      "sha256": "4ebd8a2cfabee930babd933f316cdc96663b87a43a6c2b777c85172f071d5307",
+      "bytes": 396
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx",
+      "sha256": "ffb78953bb3666c2393a16eaae0b9f4c7cdea96410b779ec1cb2a7bd83728f42",
+      "bytes": 560922
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/README.md",
+      "sha256": "2f7b342ea1a3ab5ee8f1c4394590f0b93560c3f6ad3011cd732b3c476751bd41",
+      "bytes": 1571
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/01_добавочная_точность_и_интервалы.png",
+      "sha256": "39372f9bfcea877fa099848694588c2a7c20974a2602e4bc563f2b714633e3d7",
+      "bytes": 81061
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/02_вклад_исключения_группы.png",
+      "sha256": "26119fcdf471c1039a37e12565acf2185927063b8fea8b910d82864f78564a05",
+      "bytes": 111528
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/03_перестановочная_важность.png",
+      "sha256": "969b3b4489b776682c12802d4b0cfed230c77f80cb0f416a9c16041e7fcfb13d",
+      "bytes": 44691
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/04_накопленные_локальные_эффекты_ALE.png",
+      "sha256": "247d545dd0760e66b1778fd319a6884fb600a510adfc95f282c48e56da873c56",
+      "bytes": 92407
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/05_размерная_неоднородность.png",
+      "sha256": "22cce10ad9fcc56bcf23b092f81cfa5a61fc708f21604e62d5415a2917e85669",
+      "bytes": 49534
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/06_ошибки_по_годам.png",
+      "sha256": "9a5ff49becdd71984d86170a3a0627560d51a67b660e95c46fd81f0af26f562a",
+      "bytes": 51980
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/07_наблюдаемость_источников.png",
+      "sha256": "d218cb417d1223e8a26305f86cd77df76f92e1203aded5c90a1613cd93ccc5cb",
+      "bytes": 40060
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/08_чувствительность_к_лагам_и_прокси.png",
+      "sha256": "26c73aa8f5925e64db50ba3f8116b7a8b9ef8deaa30d02165a577f89bd1cb667",
+      "bytes": 38051
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/09_региональные_ошибки.png",
+      "sha256": "35355f14b3aa0f578675fa9f347057dfef51c9ab2949597d7720b88470ea82b7",
+      "bytes": 96908
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/10_реальные_переобучения_V11.png",
+      "sha256": "dce5c4f8c1ac2f474bf99e07dae4cf86f92daa1e1ceea70442572d4bf4b95440",
+      "bytes": 128558
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_11_silhouette_k.png",
+      "sha256": "8cdd58bb6c6a2942a3ce579254829eccd7cf5094356451d4c5027953088c8daf",
+      "bytes": 83409
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_12_elbow_inertia.png",
+      "sha256": "a1abe31228c205855996ab927ded37899511e2af7a82fcbdd27c4cb0ee2e3943",
+      "bytes": 59685
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_13_type_transitions.png",
+      "sha256": "150465f61c22b959214c9b900bee1018ac1759b4b7ff87a49bbea69751891f39",
+      "bytes": 42763
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_14_cluster_forecasts.png",
+      "sha256": "81ad29b05e5f2ba6978f20cdcf3499b50845a48004958389f5cedc4b57d35d89",
+      "bytes": 114085
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_14_migration_per_1000_h1.png",
+      "sha256": "d1ffa9838742150776fca02c540eed6c5deb53a323a24235a5f5f81fe4d408e7",
+      "bytes": 100546
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_14_migration_per_1000_h3.png",
+      "sha256": "ca2b3d42adc2e59bd1f2b7d0af5260858ff603f44ae3363596f87c2e3f9438f0",
+      "bytes": 101566
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_14_population_change_pct_h1.png",
+      "sha256": "1aebc726ecd5c68539def4d256eaef8c872f6e2f426fc6b4f50b6a88815c2395",
+      "bytes": 105197
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_14_population_change_pct_h3.png",
+      "sha256": "d5230083ad3981c426c192441888ae0c0d94b2526335673cbf8ef1f662a5c589",
+      "bytes": 107515
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/figures/fig_15_hierarchy_balance.png",
+      "sha256": "df3cc1d2d82fe27163156cbb8e5ed2904e1d2de170990e8fd1c2737984f57bce",
+      "bytes": 38361
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/method/METHOD_AND_LIMITATIONS.md",
+      "sha256": "c35be0034ceddc76bda0dd2b7d7380cdb555ac890d818b2eb59b1b73adba4015",
+      "bytes": 3568
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/notebook/ML03_V13_3_1_POSTRUN_FROM_SINGLE_FULL_ARCHIVE_GITHUB_FIX.ipynb",
+      "sha256": "347ba4c96eb3c4ec3b50d55f375e535bc159740b4b1b8ae790e21f6af757f240",
+      "bytes": 64849
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/qa/heavy_local_acceptance.json",
+      "sha256": "be576e52ba6c608c855edb20aaa673ae4bcb2d23cf0daf2cf74c7085ed12239d",
+      "bytes": 797
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/qa/heavy_release_manifest.json",
+      "sha256": "c6c1273f80ff8b1e452da440bbc5e0d3d3d570d0d894fd73562263e3e34bb5ee",
+      "bytes": 1335
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/qa/qa_summary.json",
+      "sha256": "4e60b375ed83afa01607da5a5c571838357f0690092ca6c77409190563f46251",
+      "bytes": 3216
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/article_table_index.json",
+      "sha256": "2938140037fa385ba6664a38c9303828ea272570516452e90cbbe282c5445701",
+      "bytes": 27866
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/budget_share_qa.csv",
+      "sha256": "c8a869ebd42f9e5ec153fb78f8448b3273f6622326215315daf6d84889453292",
+      "bytes": 432
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/cluster_aware_paired_contrasts.csv",
+      "sha256": "d37669b22894a62dced50f6249835f3689cc729948449034f976ce1f68ebda06",
+      "bytes": 10069
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/cluster_aware_test_metrics.csv",
+      "sha256": "575d955a15fc8ca401d323b204e91b8d8b1f15dcf0fdd36fcb7dbb5fefd54995",
+      "bytes": 6416
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/cluster_gap_statistic.csv",
+      "sha256": "d840555028bcdb2e80ea06e7f5f8a693a971f27a1abd983793418f60b24276ab",
+      "bytes": 553
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/cluster_profiles.csv",
+      "sha256": "690af456cc698f598d1fa3bd0b21f01b7cc0ecf41debc3cb74213078f667ee99",
+      "bytes": 1904
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/cluster_stability.csv",
+      "sha256": "12ddb033e80c37bf1c95b6a1121a37e27fef904976bff327007b014f5ba0fc77",
+      "bytes": 3190
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/cluster_type_balance.csv",
+      "sha256": "0465d93d460d5ed820323a4bd507c8031358c3fe4c4ed208daedd9b2044a8d3c",
+      "bytes": 812
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/cluster_validation.csv",
+      "sha256": "2d9df235b68047d89ee72ed6d5ffeff603b5aab62d669a7ece4d7173c4410096",
+      "bytes": 7656
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/h5_actual_refits.csv",
+      "sha256": "b676210a84ce25d2cb3469a43d66585c41823b0dee5dae1399f3b7d174874b75",
+      "bytes": 8442
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_historical_states.csv",
+      "sha256": "340257830d371562a672f1c63c475ec3d15ae1334f5f423b283e0e9a5a86e085",
+      "bytes": 739930
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_transition_counts.csv",
+      "sha256": "be6d1801db616612ca851b40f127330f89978bef6733c2c46128d7bc03d49a5d",
+      "bytes": 13255
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_transition_probabilities.csv",
+      "sha256": "5ce23182662a326a781e384a5174a0cf9eab5f18d269b1119f2c8a80b2f52eff",
+      "bytes": 16505
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_typology_assignments.csv",
+      "sha256": "32fbe47243ff9123082ed05643d1a9b94dee52a77a5a2ca7ea7059cf827927c5",
+      "bytes": 416291
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_typology_profiles.csv",
+      "sha256": "f72d46c5d5d10a7f509dd47e74a07972fca07f056871d444f3109a128c3f3e50",
+      "bytes": 11690
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_typology_validation.csv",
+      "sha256": "79bd9e284cadacb042b9982856e289bb33063cfcedf1b6b5a76ed68726f57b5e",
+      "bytes": 3278
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_within_type_diagnostics.csv",
+      "sha256": "5f0eeb245782fa47118083b36ac39e04deeeca690231b63f8172429221649cb6",
+      "bytes": 1806
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/hierarchical_within_type_regressions.csv",
+      "sha256": "c8388a2939e4daefa62c7a6d7440eed5a8e584d369ee41f6610b8a3bb97fa146",
+      "bytes": 13119
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/historical_changepoints.csv",
+      "sha256": "c441f92946e6fcda9b77191fe5863fb2f7881fc7904a2d77edf0f9b359fc8ff3",
+      "bytes": 177989
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/historical_hmm_states.csv",
+      "sha256": "c6b43cd4165bba3ffdc23cd1ad2b3b49f5a3ec0d89924ded60f067c9cf07d953",
+      "bytes": 51
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/model_test_metrics.csv",
+      "sha256": "ffaa0c528a696180ac60ced032fd5d72356ad2357ce130766f6b44b27d516f77",
+      "bytes": 233515
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/municipality_simulation_states.csv",
+      "sha256": "a7a763ad07fd4715c579557bbac4b27ca0b045a1a1c9f4ec1c54d8c5c13f82e3",
+      "bytes": 3902551
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/municipality_state_year.csv",
+      "sha256": "0e8d180a23931ea86aad38cfe78e70fdfb376477f162a29514c81bdbc9442ca7",
+      "bytes": 2622014
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/municipality_trajectory_types.csv",
+      "sha256": "85b42cbad676c066bd9df93168e5999d9d4b9ef06c451d57e76a45bb060fbd85",
+      "bytes": 417775
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/municipality_type_assignments.csv",
+      "sha256": "5c9a3f5a1b369be72f15b29f46468210d76b8b5a8f72ff6f1c29f9a233b7bafe",
+      "bytes": 644209
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/municipality_type_year_summary.csv",
+      "sha256": "5953c1b4ada452992b908b52c5bdc06d1d4f9840a499017501e65b26acb22873",
+      "bytes": 1343
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/paired_comparisons.csv",
+      "sha256": "7bfc41570b353a37d53f59c6b9668e36614f340d795a20f7b4c77ab83e5b53ed",
+      "bytes": 72865
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/panel_regression_results.csv",
+      "sha256": "21e3881e64f65ef0227ae6cd01d250ae4af3d2d32ab8a60e0d73db4b4f0823ac",
+      "bytes": 13976
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/regression_diagnostics.csv",
+      "sha256": "7d1475156591a588cec9f73b16174e03437312de8cf1bd97368e4f975cfdac46",
+      "bytes": 340
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/spatial_diagnostics.csv",
+      "sha256": "a85a2794e39a587378d2373b347329484d41d80247ceccc015e5e77a146b9d9e",
+      "bytes": 247
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/spatial_local_moran.csv",
+      "sha256": "24a76356a9e5c316bc65e203ffc69e35c7bd77c72799896e5787e8ec756f33c3",
+      "bytes": 47814
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/structural_feature_coverage.csv",
+      "sha256": "813a5538a69938f2f0c22cb42b19532e91258e42ec5b1aa2ee7ae814c6f5b879",
+      "bytes": 1155
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/structural_feature_selection.csv",
+      "sha256": "813a5538a69938f2f0c22cb42b19532e91258e42ec5b1aa2ee7ae814c6f5b879",
+      "bytes": 1155
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/trajectory_coverage.csv",
+      "sha256": "6b8f1d9228c79ccd39bc95941dcf3f356ec2a4976a6271beb6ddbb44d8626fac",
+      "bytes": 78857
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/trajectory_dtw.csv",
+      "sha256": "abb4994f7ac8f8042fbae1b3b6c2bf5f9deafb7f608c782cfd2467adfab77a50",
+      "bytes": 14257
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/trajectory_validation.csv",
+      "sha256": "5e1c8ed8fe362b8ca8216fa2b77a626f6ea72616f8eeb6bcde9326a517e9fecb",
+      "bytes": 1162
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/type_model_errors.csv",
+      "sha256": "badce2e2be75351baad0494a002680011b127e65176bb9afd45750c9974d242c",
+      "bytes": 12774
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/type_transition_counts.csv",
+      "sha256": "e8298bf8b211632636068a6de757c735231d673f1492075e9c8881182e4f84a8",
+      "bytes": 850
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/type_transition_probabilities.csv",
+      "sha256": "339a010709736ba7e0210442d2cea14d397489e28db920cbddba2c5983a08e70",
+      "bytes": 1269
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/v1331_inference_hierarchical_within_type_regressions.csv",
+      "sha256": "ad29e3cfd295fc32e078efeb3de1ae7c2b4e24b5a31e6841f81859f366e37ede",
+      "bytes": 13419
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/v1331_inference_panel_regression_results.csv",
+      "sha256": "c87133d91f21efdaeb96f7d043567ade8eb088d04fc9c21eb4d6c8e2549c44a4",
+      "bytes": 14441
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/v1331_inference_within_type_regressions.csv",
+      "sha256": "196e6613f936ebe4e20b6c2c836390d24e8d546e47418dece2e77cf6295d7699",
+      "bytes": 3449
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/within_type_diagnostics.csv",
+      "sha256": "16ded101cb9de5c327f146886c5d16d3414a507a447d4b5c4eda139593ac4bd4",
+      "bytes": 479
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/tables/within_type_regressions.csv",
+      "sha256": "7331bf5d60343f3d94a5e348c23e03c9531855156375ddb3a2f0f48698799abf",
+      "bytes": 3372
+    },
+    {
+      "path": "research/ml03_municipal_demography/v13_3/notebook/ML03_V13_3_FINAL_FULL_MUNICIPAL_RESEARCH.ipynb",
+      "sha256": "dbad5bdc9092691149123e7aa3a488b09d3d88c2411803a693455abad6d77e46",
+      "bytes": 756902
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "v13_version": "stage2-ml3-v13.3.0-final-full-hierarchical",
+  "source_sha": "58473f995440daac295ca32532959f101bfa14ea",
+  "scientific_ready": true,
+  "missing_gates": [],
+  "v13_structural_status": "PARTIAL",
+  "v13_trajectory_status": "PASS",
+  "v13_predictive_status": "PASS",
+  "v133_hierarchy_status": "PASS",
+  "v133_hierarchy_qa": [
+    {
+      "status": "PASS",
+      "n": 2277,
+      "n_levels": 3,
+      "n_types_per_level": [
+        3,
+        6,
+        9
+      ],
+      "largest_final_share": 0.3407992973210365,
+      "n_selected_splits": 6,
+      "n_transitions": 126
+    }
+  ],
+  "v13_predictive_qa": [
+    {
+      "target": "migration_per_1000",
+      "horizon": 1,
+      "protocol": "ROLLING_TIME",
+      "status": "PASS",
+      "n": 30352
+    },
+    {
+      "target": "migration_per_1000",
+      "horizon": 3,
+      "protocol": "ROLLING_TIME",
+      "status": "PASS",
+      "n": 29610
+    },
+    {
+      "target": "population_change_pct",
+      "horizon": 1,
+      "protocol": "ROLLING_TIME",
+      "status": "PASS",
+      "n": 30471
+    },
+    {
+      "target": "population_change_pct",
+      "horizon": 3,
+      "protocol": "ROLLING_TIME",
+      "status": "PASS",
+      "n": 29876
+    }
+  ],
+  "source_assets": 52,
+  "n_original_test_metrics": 1704,
+  "n_original_forecast_rows": 3645395,
+  "n_structural_assignments": 2277,
+  "n_cluster_aware_test_metrics": 28,
+  "v133_cluster_statistical_ready": true,
+  "v133_heavy_release_manifest": {
+    "version": "stage2-ml3-v13.3.0-final-full-hierarchical",
+    "repo": "AntonDozhdikov/Demograf_sovetnik",
+    "github_folder": "research/ml03_municipal_demography/v13_3",
+    "release_tag": "ml03-v13.3-88adc2ea13791c60",
+    "asset_count": 5,
+    "model_files": 72,
+    "files": [
+      {
+        "name": "ML03_V13_3_test_predictions.parquet",
+        "bytes": 99606776,
+        "sha256": "8da9b4ffca6efce32776a550ce28658da4b65206058947537cf166f4627a1a64"
+      },
+      {
+        "name": "ML03_V13_3_analysis_panel.parquet",
+        "bytes": 3653555,
+        "sha256": "df7b477e385dbe0fd0abbd664e179b48fd0f26f76caf0e333379f33281bc0310"
+      },
+      {
+        "name": "ML03_V13_3_forecast_panel.parquet",
+        "bytes": 5766033,
+        "sha256": "9ae6de54311189f90e36da58a43bdc9427b63c319944a0af650a7c18b4668666"
+      },
+      {
+        "name": "ML03_V13_3_full_results.xlsx",
+        "bytes": 1995177,
+        "sha256": "a777ce8775760a2b8a142f771dd6ba03bba4f555ea8859e91d358052b88fab30"
+      },
+      {
+        "name": "ML03_V13_3_models.tar",
+        "bytes": 92252160,
+        "sha256": "f3e009a262e87840e0bcaddf1c227551ed0ec27c5ea083e9f1506c46ad58c29c"
+      }
+    ],
+    "release_url": "https://github.com/AntonDozhdikov/Demograf_sovetnik/releases/tag/ml03-v13.3-88adc2ea13791c60",
+    "note": "GitHub Releases, immutable-by-policy tag; sha256/size verified; raw source assets excluded"
+  },
+  "v132_base_science_ready": true,
+  "v132_extended_science_ready": false,
+  "v132_methods": {
+    "structural": "PARTIAL",
+    "trajectories": "PASS",
+    "cluster_forecast": "PASS",
+    "spatial_status": "PASS_EXPLORATORY",
+    "hmm_status": "NOT_FEASIBLE_PACKAGE",
+    "regression_coefficients": 50,
+    "within_type_coefficients": 12
+  }
+}

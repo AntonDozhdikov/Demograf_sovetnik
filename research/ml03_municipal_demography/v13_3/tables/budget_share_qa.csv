@@ -1,0 +1,3 @@
+﻿feature,source_indicator_code,n_observed_before,n_invalid_source_rows,n_valid_after,max_abs_source_before,max_model_after,range_rule,action,source_files_modified,status
+G4_03,Y48013015,21375,89,21286,9522982.1,100.0,"[0,100] bounded ratio in percent",MASK_INVALID_VALUES_PRESERVE_RAW_ROWS,False,PASS
+G4_04,Y48013019,1836,9,1827,236792152.6,97.0,"[0,100] bounded ratio in percent",MASK_INVALID_VALUES_PRESERVE_RAW_ROWS,False,PASS

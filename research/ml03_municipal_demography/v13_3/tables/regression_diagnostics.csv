@@ -1,0 +1,7 @@
+﻿method,target,status,n,n_features
+TWO_WAY_FE,migration_per_1000,PASS,6691,6.0
+QUANTILE_REGRESSION,migration_per_1000,PASS,6691,
+MIXED_REGION_INTERCEPT,migration_per_1000,PASS,3200,
+TWO_WAY_FE,population_change_pct,PASS,6691,6.0
+QUANTILE_REGRESSION,population_change_pct,PASS,6691,
+MIXED_REGION_INTERCEPT,population_change_pct,PASS,3200,
