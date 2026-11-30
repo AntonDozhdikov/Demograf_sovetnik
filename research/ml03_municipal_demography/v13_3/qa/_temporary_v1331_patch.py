@@ -93,7 +93,7 @@ LEDGER.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 receipt = json.loads(RECEIPT.read_text(encoding="utf-8"))
 assert receipt["status"] == "PUBLISHED_COMPLETE"
-repo, tag = receipt["repo"], receipt["release_tag"]
+repo, tag = receipt.get("repo", "AntonDozhdikov/Demograf_sovetnik"), receipt["release_tag"]
 for name in receipt["heavy_asset_links"]:
     receipt["heavy_asset_links"][name] = "https://github.com/" + repo + "/releases/download/" + tag + "/" + name
 for p in (XLSX, IDX, MNF, LEDGER):
