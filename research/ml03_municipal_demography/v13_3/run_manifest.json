@@ -49,8 +49,8 @@
     },
     {
       "path": "research/ml03_municipal_demography/v13_3/ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx",
-      "sha256": "ffb78953bb3666c2393a16eaae0b9f4c7cdea96410b779ec1cb2a7bd83728f42",
-      "bytes": 560922
+      "sha256": "05325f20132c231902a1912d2448af465eac45f10cee3bbdfa3777dad4580ffd",
+      "bytes": 571794
     },
     {
       "path": "research/ml03_municipal_demography/v13_3/README.md",
@@ -179,8 +179,8 @@
     },
     {
       "path": "research/ml03_municipal_demography/v13_3/tables/article_table_index.json",
-      "sha256": "2938140037fa385ba6664a38c9303828ea272570516452e90cbbe282c5445701",
-      "bytes": 27866
+      "sha256": "b6df2f9f5e5d220ff657e59251f1bc2081956b11ac7e529fd6ecd223f66f930c",
+      "bytes": 30450
     },
     {
       "path": "research/ml03_municipal_demography/v13_3/tables/budget_share_qa.csv",
