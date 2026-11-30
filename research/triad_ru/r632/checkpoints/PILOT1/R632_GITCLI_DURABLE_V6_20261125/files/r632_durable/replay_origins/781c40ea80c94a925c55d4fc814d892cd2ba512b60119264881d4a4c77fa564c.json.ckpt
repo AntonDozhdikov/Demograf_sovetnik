@@ -1,0 +1,1 @@
+{"component": "TFR", "frozen_state_sha": "a00b89b20a0389541b767b7b24ce3db2d6a9ffd384724f9053387e86af7cb1b8", "horizon": 1, "level": "region", "mae_gain": 0.0, "n_pred": 11, "protocol": "TERRITORY_ONLY", "regional_blocks": 11, "status": "EXECUTED_INDEPENDENT_ORIGIN_RESELECTION", "train_cutoff": 2014, "year": 2016}
