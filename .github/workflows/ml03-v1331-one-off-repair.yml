@@ -1,0 +1,29 @@
+name: ML03 V13.3.1 one-off publication integrity repair
+on:
+  push:
+    branches:
+      - ml03-v1331-publication-qa-fix
+    paths:
+      - .github/workflows/ml03-v1331-one-off-repair.yml
+permissions:
+  contents: write
+jobs:
+  verify-and-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout correction branch
+        uses: actions/checkout@v4
+        with:
+          ref: ml03-v1331-publication-qa-fix
+          persist-credentials: true
+      - name: Apply exact checked repair and verify all publication checksums
+        run: python research/ml03_municipal_demography/v13_3/qa/_temporary_v1331_patch.py
+      - name: Remove one-off repair machinery and commit only repaired publication
+        run: |
+          git rm research/ml03_municipal_demography/v13_3/qa/_temporary_v1331_patch.py .github/workflows/ml03-v1331-one-off-repair.yml
+          git add research/ml03_municipal_demography/v13_3/ML03_V13_3_1_HIERARCHY_SUPPLEMENT.xlsx research/ml03_municipal_demography/v13_3/tables/article_table_index.json research/ml03_municipal_demography/v13_3/run_manifest.json research/ml03_municipal_demography/v13_3/qa/sha256sums.txt research/ml03_municipal_demography/v13_3/publication_receipt.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "fix(ml03): preserve municipal codes and reconcile publication manifests"
+          git push origin HEAD:ml03-v1331-publication-qa-fix
