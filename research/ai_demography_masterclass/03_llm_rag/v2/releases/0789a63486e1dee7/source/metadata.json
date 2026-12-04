@@ -1,0 +1,194 @@
+{
+  "mode": "real",
+  "source_url": "https://raw.githubusercontent.com/AntonDozhdikov/Demograf_sovetnik/58473f995440daac295ca32532959f101bfa14ea/data/processed/01_demography/d01_00_00.parquet",
+  "sha256": "7564bcb6af322758369069273f15462ba42404e7e2aa6c1c89886e467477ed5f",
+  "size_bytes": 665008,
+  "n_rows": 31445,
+  "regions": [
+    "Нижегородская область",
+    "Республика Татарстан",
+    "Приморский край"
+  ],
+  "selected_municipalities": [
+    {
+      "region": "Нижегородская область",
+      "oktmo": "22602000",
+      "municipality": "Ардатовский",
+      "year": 2023,
+      "population": 21467,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Нижегородская область",
+      "oktmo": "22605000",
+      "municipality": "Балахнинский",
+      "year": 2023,
+      "population": 73168,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Нижегородская область",
+      "oktmo": "22609000",
+      "municipality": "Большеболдинский",
+      "year": 2023,
+      "population": 10208,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Нижегородская область",
+      "oktmo": "22610000",
+      "municipality": "Большемурашкинский",
+      "year": 2023,
+      "population": 8977,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Нижегородская область",
+      "oktmo": "22612000",
+      "municipality": "Бутурлинский",
+      "year": 2023,
+      "population": 12668,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Нижегородская область",
+      "oktmo": "22614000",
+      "municipality": "Вадский",
+      "year": 2023,
+      "population": 13572,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Республика Татарстан",
+      "oktmo": "92601000",
+      "municipality": "Агрызский",
+      "year": 2023,
+      "population": 33592,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Республика Татарстан",
+      "oktmo": "92602000",
+      "municipality": "Азнакаевский",
+      "year": 2023,
+      "population": 56892,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Республика Татарстан",
+      "oktmo": "92604000",
+      "municipality": "Аксубаевский",
+      "year": 2023,
+      "population": 26515,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Республика Татарстан",
+      "oktmo": "92605000",
+      "municipality": "Актанышский",
+      "year": 2023,
+      "population": 27580,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Республика Татарстан",
+      "oktmo": "92606000",
+      "municipality": "Алексеевский",
+      "year": 2023,
+      "population": 24430,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Республика Татарстан",
+      "oktmo": "92607000",
+      "municipality": "Алькеевский",
+      "year": 2023,
+      "population": 17992,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Приморский край",
+      "oktmo": "05502000",
+      "municipality": "Анучинский",
+      "year": 2023,
+      "population": 12074,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Приморский край",
+      "oktmo": "05517000",
+      "municipality": "Лазовский",
+      "year": 2023,
+      "population": 12223,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Приморский край",
+      "oktmo": "05526000",
+      "municipality": "Октябрьский",
+      "year": 2023,
+      "population": 26199,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Приморский край",
+      "oktmo": "05532000",
+      "municipality": "Пограничный",
+      "year": 2023,
+      "population": 21523,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Приморский край",
+      "oktmo": "05540000",
+      "municipality": "Тернейский",
+      "year": 2023,
+      "population": 9966,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    },
+    {
+      "region": "Приморский край",
+      "oktmo": "05546000",
+      "municipality": "Ханкайский",
+      "year": 2023,
+      "population": 20115,
+      "births": null,
+      "deaths": null,
+      "migration": null
+    }
+  ]
+}
