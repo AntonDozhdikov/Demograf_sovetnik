@@ -1,0 +1,36 @@
+{
+  "version": "03-rag-v2.0",
+  "n_docs": 31,
+  "n_questions": 32,
+  "llm_result_count": 9,
+  "files_sha256": {
+    "README.txt": "4ede77f0385e2cb0595f557b6cf82cbceaae47cd9aacb7f25278a00999c22559",
+    "docs.json": "6d7659aaa66ed335928aa981cf8849499f170b44b18f9be079f9ccfff3b7db06",
+    "evaluation.json": "9c3b11767c5fb0f149d335ca6b10e10a76c3fdb1a889544cdee85ce2d98a7efd",
+    "llm_results.json": "94f8bb26e6172bacaad21d299e0049477936044a32e97e442abbef8cd62c0623",
+    "questions.json": "53a26e764479e0135276dcea52f8521662659f7471218ed02495d625ac93dbf6",
+    "rag_core.py": "495641d04d6ba6ef81ebde1874f56c64fd0c8c866d8c4ae8e840563cd5aaa08b",
+    "search_index.joblib": "c48315bfef24d098eb956a72281962991902d207ff296f7159c5aab738c70197",
+    "source_educational_cards.json": "958eaa432a71a51952f62110eb79c7892c2f51630a6afae3a9a5ec9706b391dc",
+    "source_metadata.json": "ff8fb9347f5ce91578c33ab0ce5eeb1017a0eb087f158006c2c1c6be6dd47fc9",
+    "source_municipal_demography.parquet": "7564bcb6af322758369069273f15462ba42404e7e2aa6c1c89886e467477ed5f"
+  },
+  "extra": {
+    "data_source": "real",
+    "source_url": "https://raw.githubusercontent.com/AntonDozhdikov/Demograf_sovetnik/58473f995440daac295ca32532959f101bfa14ea/data/processed/01_demography/d01_00_00.parquet",
+    "source_sha256": "7564bcb6af322758369069273f15462ba42404e7e2aa6c1c89886e467477ed5f",
+    "trained_components": [
+      "word_tfidf",
+      "char_tfidf",
+      "lsa",
+      "ranking_classifier"
+    ],
+    "llm_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "llm_fine_tuning": false,
+    "saved_llm_answers": 9,
+    "utc_built": "2026-12-04T08:32:18.412558+00:00",
+    "repo": "AntonDozhdikov/Demograf_sovetnik",
+    "segment": "research/ai_demography_masterclass/03_llm_rag/v2",
+    "generation_errors": []
+  }
+}
