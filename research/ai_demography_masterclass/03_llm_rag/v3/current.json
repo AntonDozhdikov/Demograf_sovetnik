@@ -1,0 +1,77 @@
+{
+  "schema": 3,
+  "release": "a1c6a989eea5b6177a71",
+  "bundle_sha256": "a1c6a989eea5b6177a711d1f5324969afbe7e19fdee94cafa48bd56bd01108ca",
+  "bundle_size": 98340837,
+  "parts": [
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part000",
+      "sha256": "c5b671bdda643fd7d84cfc423ddcb33d12e4ed9d1981c4c925da0ae1f4dd84fc",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part001",
+      "sha256": "d2e81318ec8585946ce62bef96a64137ffef2830cf2b807cfed326fea2fb83f1",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part002",
+      "sha256": "72c2d2a139295169be936ef4ff7f18e960a3432bc28b27b73dfa9b80d4d06feb",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part003",
+      "sha256": "7579aa5542faf5af30c165d8da9ac1a87e25ba54aada4b20346ef1f2eaf08ca8",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part004",
+      "sha256": "3ac2aead9eff27c6ddef5f58113f60572137e14292ba4d69a19b2d2af2110b92",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part005",
+      "sha256": "80438f0fe25c8cddb4cbfbf9aee900f4e2f8f5241b51aa2ada458227ccc69fdf",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part006",
+      "sha256": "c073a57d611562cb821aaacca23854b84a21ef836fa20ce134aa163455df5db1",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part007",
+      "sha256": "a71428959009272067d995923551217f61d760d3586ac4f7df48fc9e0cb16e92",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part008",
+      "sha256": "f83af930dfa6fe4776adee136e027e5bc5fa0079bf57bc6a1392a99a604ca8f0",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part009",
+      "sha256": "730e8d7fd88589775550dc5c32c0b528ee84c31572c52dadc903c0a68f657239",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part010",
+      "sha256": "fbeca6473eb3f2ce3a43a89b4b7f95c8e3a8905ce76589f4f6ba8ff51f707877",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part011",
+      "sha256": "251a7c0b9c92cf2c97d2feaef7be806d7139d4f35d8022f45f8c98a4db995a13",
+      "size": 8000000
+    },
+    {
+      "path": "research/ai_demography_masterclass/03_llm_rag/v3/releases/a1c6a989eea5b6177a71/package.part012",
+      "sha256": "68d6089240fd9bb3637b1482d4f0cd40be21cfe8b293b76df45313ecab922aaa",
+      "size": 2340837
+    }
+  ],
+  "repo": "AntonDozhdikov/Demograf_sovetnik",
+  "segment": "research/ai_demography_masterclass/03_llm_rag/v3",
+  "format": "chunked-zip",
+  "validated": true
+}
