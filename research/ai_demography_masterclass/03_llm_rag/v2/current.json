@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "repo": "AntonDozhdikov/Demograf_sovetnik",
+  "segment": "research/ai_demography_masterclass/03_llm_rag/v2",
+  "branch": "main",
+  "release": "releases/0789a63486e1dee7",
+  "bundle_path": "research/ai_demography_masterclass/03_llm_rag/v2/releases/0789a63486e1dee7/bundle.zip",
+  "bundle_sha256": "0789a63486e1dee7af1eb1d3d0021c52b41dd98de10289a17b8123c5ec304ea7",
+  "bundle_size": 864075,
+  "source_mode": "real",
+  "llm_result_count": 9,
+  "trained_components": [
+    "TF-IDF",
+    "LSA",
+    "ranker"
+  ],
+  "files_sha256": {
+    "releases/0789a63486e1dee7/bundle.zip": "0789a63486e1dee7af1eb1d3d0021c52b41dd98de10289a17b8123c5ec304ea7",
+    "releases/0789a63486e1dee7/source/educational_cards.json": "958eaa432a71a51952f62110eb79c7892c2f51630a6afae3a9a5ec9706b391dc",
+    "releases/0789a63486e1dee7/source/metadata.json": "ff8fb9347f5ce91578c33ab0ce5eeb1017a0eb087f158006c2c1c6be6dd47fc9",
+    "releases/0789a63486e1dee7/trained/search_index.joblib": "c48315bfef24d098eb956a72281962991902d207ff296f7159c5aab738c70197",
+    "releases/0789a63486e1dee7/trained/manifest.json": "fd4a990b68985bed90bc52c1dc44610b1e2b7ce97aaf2757ff9f0d34c463cc3c",
+    "releases/0789a63486e1dee7/trained/llm_results.json": "94f8bb26e6172bacaad21d299e0049477936044a32e97e442abbef8cd62c0623",
+    "releases/0789a63486e1dee7/source/municipal_demography.parquet": "7564bcb6af322758369069273f15462ba42404e7e2aa6c1c89886e467477ed5f"
+  },
+  "updated_utc": "2026-12-04T08:32:38.093519+00:00"
+}
