@@ -1,0 +1,29 @@
+{
+  "base": {
+    "name": "Сбалансированная стратегия",
+    "youth_priority": 0.55,
+    "family_priority": 0.25,
+    "health_priority": 0.2
+  },
+  "candidate": {
+    "name": "Кандидат 37688",
+    "youth_priority": 0.492205835887579,
+    "family_priority": 0.22194705376493987,
+    "health_priority": 0.28584711034748117
+  },
+  "training_base": -168.65423411024253,
+  "training_candidate": -167.8895961304329,
+  "holdout_base": -169.34336850110537,
+  "holdout_candidate": -168.8891459733974,
+  "difference": 0.45422252770798544,
+  "bootstrap_ci95": [
+    0.048066457462567824,
+    0.8307268409708303
+  ],
+  "hard_constraints_pass": true,
+  "statistical_gate_pass": true,
+  "state": "ПРЕДЛОЖИТЬ ЭКСПЕРТУ",
+  "expert_approved": false,
+  "n_train": 16,
+  "n_holdout": 16
+}

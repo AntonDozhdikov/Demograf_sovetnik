@@ -1,0 +1,19 @@
+{
+  "files": {
+    "rl04_env.py": "b043eef13b62dc624c3242998316512fa20e2d9739c650c28bf1d818bb251cfa",
+    "rl04_train.py": "e1201183e911e85427ea209385eda46ba29adaa0870d8633f1773e8fbf163988",
+    "rl04_release.py": "87992f4b264990557b75572c0467ed1124afaf972ae687f7c1dcef78e2f7c093",
+    "weights/dqn_seed73.npz": "5a99af6a3a9841a22766be4ee4c741ca5518f562cc066f169ebf27b897ba909c",
+    "weights/mappo_seed73.npz": "6ba4b750d6749dc9ec1ee23ebf1c79657efff5e1be1cb9828ffbc69f346786b4",
+    "evidence/reward_comparison.csv": "9fa5fe0f8c6fcf4e3c38c968bccd83f93d1c790d5ac9c7ab4a3ea690bfc8138e",
+    "evidence/reward_tests.csv": "dcac26ebc66d7e981cd5f9cad0cda9a3d0a38decc92c95ef66c18e445e540fbd",
+    "advisor06.py": "1c91748fc312e010b560937020d6358010f343127a28b11beb7af33003efcd47"
+  },
+  "description": "Файлы 04A взяты из 04_rl_drl_marl_install(1).zip; таблицы из Архивы эксперимента.zip",
+  "scientific_limits": [
+    "Синтетическая среда",
+    "Демографическая модель не откалибрована на фактических регионах",
+    "Агенты 04A обучены на 12 годах; вне этого горизонта не проверены",
+    "Эксперимент reward hacking относится к другой MAPPO-среде"
+  ]
+}

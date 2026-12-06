@@ -1,0 +1,100 @@
+{
+  "project": "Demograf_sovetnik / 06A digital demographic advisor",
+  "version": "1.0",
+  "published_at_utc": "2026-12-06",
+  "source_zip_sha256": "84ee12c2561984ded5bd71aaf1cb86d6e4a17385c855a7a0cae55c3736ee3a03",
+  "notebook_sha256": "255fb403e14f47d21a5da6c0e9ebc9934b247c44f6e53768da7c5af8968a21d7",
+  "package_files": 17,
+  "simulation": "synthetic",
+  "gpu_required": false,
+  "trained_models": [
+    "Double DQN",
+    "MARL/PPO"
+  ],
+  "files": {
+    "06A_install_v1.zip": {
+      "sha256": "84ee12c2561984ded5bd71aaf1cb86d6e4a17385c855a7a0cae55c3736ee3a03",
+      "size": 269501
+    },
+    "06A_research_CPU_v1_0.ipynb": {
+      "sha256": "255fb403e14f47d21a5da6c0e9ebc9934b247c44f6e53768da7c5af8968a21d7",
+      "size": 369742
+    },
+    "README.md": {
+      "sha256": "342d91efbbd20d5083f0e5163c3b1e9ceec51b078b8a770bd89f3d3fa2d3818c",
+      "size": 3400
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "13d354e41a920d4b2904805bd19f5cb1ae73ab23fb3375409f8e58b69cfd230c",
+      "size": 2059
+    },
+    "package/advisor06.py": {
+      "sha256": "1c91748fc312e010b560937020d6358010f343127a28b11beb7af33003efcd47",
+      "size": 18106
+    },
+    "package/evidence/reward_comparison.csv": {
+      "sha256": "9fa5fe0f8c6fcf4e3c38c968bccd83f93d1c790d5ac9c7ab4a3ea690bfc8138e",
+      "size": 826
+    },
+    "package/evidence/reward_tests.csv": {
+      "sha256": "dcac26ebc66d7e981cd5f9cad0cda9a3d0a38decc92c95ef66c18e445e540fbd",
+      "size": 752
+    },
+    "package/research_06A/evolution.json": {
+      "sha256": "5c86338e0be9aec156042848bd26a69df5a22333e00f0ceedcb4a23fccc4569c",
+      "size": 819
+    },
+    "package/research_06A/recommendations.json": {
+      "sha256": "93710abffb1a97a01e630c35e5f184ba7eec1f994fdd0ca431cae8de89e1c0b2",
+      "size": 13069
+    },
+    "package/research_06A/risk_critic.npz": {
+      "sha256": "ef5737e388466faadb872063d49e4600f647d9d1cdb50ceaad826af89abcac5f",
+      "size": 964
+    },
+    "package/research_06A/risk_critic_evaluation.json": {
+      "sha256": "baa2fef6ea41c3f4a27addafcdfcace3b779a3b867ff8569acd0458981d0c6ab",
+      "size": 338
+    },
+    "package/research_06A/source_manifest.json": {
+      "sha256": "5f10c1ce8beb4effc1fa49fdb1ea7bd8087de000d2c0f3194b27afc47c0dbdd5",
+      "size": 1342
+    },
+    "package/research_06A/trajectory_Double_DQN.csv": {
+      "sha256": "a25998c653b726ac26f9ff594fc328570eab6e90924ce46c80dd9c93e0433665",
+      "size": 4206
+    },
+    "package/research_06A/trajectory_MARL_(PPO).csv": {
+      "sha256": "00fa8c39b3b5c41f7fd9805560efab5f68cc155663740139b204addff25f26f1",
+      "size": 4077
+    },
+    "package/research_06A/trajectory_Сбалансированная_стратегия.csv": {
+      "sha256": "c99cc5ea876a326dd959910a8ccb55be91ed2cd9526425a972d3686cf4e5f783",
+      "size": 4095
+    },
+    "package/research_06A/trajectory_Удержание_молодых.csv": {
+      "sha256": "09dc002d071a159c9936bf18a8bcb36ffec9ecf08d27cbc55a1fb4e018482038",
+      "size": 4080
+    },
+    "package/rl04_env.py": {
+      "sha256": "b043eef13b62dc624c3242998316512fa20e2d9739c650c28bf1d818bb251cfa",
+      "size": 11130
+    },
+    "package/rl04_release.py": {
+      "sha256": "87992f4b264990557b75572c0467ed1124afaf972ae687f7c1dcef78e2f7c093",
+      "size": 10395
+    },
+    "package/rl04_train.py": {
+      "sha256": "e1201183e911e85427ea209385eda46ba29adaa0870d8633f1773e8fbf163988",
+      "size": 20379
+    },
+    "package/weights/dqn_seed73.npz": {
+      "sha256": "5a99af6a3a9841a22766be4ee4c741ca5518f562cc066f169ebf27b897ba909c",
+      "size": 176871
+    },
+    "package/weights/mappo_seed73.npz": {
+      "sha256": "6ba4b750d6749dc9ec1ee23ebf1c79657efff5e1be1cb9828ffbc69f346786b4",
+      "size": 57230
+    }
+  }
+}
