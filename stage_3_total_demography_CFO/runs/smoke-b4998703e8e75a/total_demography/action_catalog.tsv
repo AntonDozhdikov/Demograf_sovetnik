@@ -1,0 +1,171 @@
+action_id	title_ru	scale_unit	lag_min	lag_max	sector	target	infra	capacity_per_unit	staff_per_unit	price_basis	unit_wage_months	fixed_wage_months	min_scale	max_scale	effect	federal	gate
+F01	Выплата при рождении первого ребёнка	ребёнок	1	3	1	family	-1	0	0.0002	transfer	1.1	4	1	50000	0.036	0	birth_1
+F02	Выплата при рождении второго ребёнка	ребёнок	1	4	1	family	-1	0	0.0003	transfer	2.0	4.5	1	40000	0.051	0	birth_2
+F03	Поддержка многодетных семей	семья/год	0	5	1	family	-1	0	0.0003	transfer	1.8	5	1	120000	0.052	0	large_family
+F04	Региональный материнский капитал	семья	1	5	1	family	-1	0	0.001	transfer	2.8	7	1	40000	0.056	0	regional_capital
+F05	Субсидирование жилищных расходов молодых семей	семья/год	1	5	1	housing	-1	0	0.001	transfer	2.4	8	1	30000	0.062	0	housing_need
+F06	Ясли и детские сады	место	2	5	1	family	1	1	0.15	build	27	180	20	6000	0.085	0	sites
+F07	Компенсация расходов на присмотр за детьми	ребёнок/год	0	3	1	family	-1	0	0.0005	transfer	1.1	6	1	50000	0.040	0	childcare
+F08	Поддержка студенческих семей	семья/год	1	4	1	family	-1	0	0.0008	transfer	1.3	4.2	1	14000	0.041	0	student_family
+F09	Содействие гибкой занятости родителей	рабочее место	0	3	4	jobs	-1	0	0.013	service	0.85	7.5	1	15000	0.047	0	employers
+F10	Долговременный уход за пожилыми	получатель/год	1	4	1	health	-1	0	0.25	service	5.8	15	1	30000	0.051	0	care
+H01	Поликлиники	посещение в смену	2	5	2	health	6	1	0.18	build	77	550	20	5000	0.077	0	sites
+H02	ФАП	объект	1	3	2	health	6	18	3	build	480	85	1	150	0.073	0	sites
+H03	Привлечение медицинских работников	специалист	0	3	2	health	-1	0	0.013	transfer	10	19	1	4000	0.072	0	medical_posts
+H04	Кардиологические центры	лечебное место	1	5	2	health	6	1	1.7	build	86	1200	10	1200	0.060	0	sites
+H05	Онкологическая помощь	пациент	2	7	2	health	-1	0	0.035	service	12	40	1	42000	0.064	0	medical_provider
+H06	Диспансеризация	человек	1	5	2	health	-1	0	0.002	service	0.10	12	50	250000	0.055	0	medical_provider
+H07	Скорая помощь	бригада	1	3	2	health	6	1	8	equipment	108	45	1	400	0.067	0	medical_provider
+H08	Перинатальные центры	лечебное место	2	5	2	family	6	1	2.3	build	117	1600	10	800	0.070	0	sites
+H09	Профилактика заболеваний и зависимостей	участник	2	10	2	health	-1	0	0.004	service	0.18	10	50	200000	0.043	0	providers
+H10	Массовый спорт	участник	3	10	10	health	-1	0	0.015	service	0.31	22	20	150000	0.033	0	providers
+K01	Переподготовка безработных	обучающийся	0	2	4	jobs	-1	0	0.032	service	1.18	9	10	30000	0.055	0	training
+K02	Переобучение старших работников	обучающийся	1	3	4	jobs	-1	0	0.037	service	1.35	10	10	30000	0.047	0	training
+K03	Целевая подготовка дефицитных специалистов	студент	2	7	4	edu	-1	0	0.09	service	5.7	15	5	10000	0.061	0	target_training
+K04	Субсидирование найма молодёжи	рабочее место	0	2	4	jobs	-1	0	0.008	transfer	2.7	12	1	25000	0.056	0	employers
+K05	Трудовая мобильность	работник	0	2	4	migration	-1	0	0.014	transfer	2.3	11	1	20000	0.057	0	employers
+K06	Центры занятости	центр	1	3	4	jobs	-1	5500	18	equipment	360	100	1	45	0.045	0	public_provider
+K07	Поддержка занятости людей с инвалидностью	рабочее место	0	3	4	jobs	-1	0	0.032	service	3.3	13	1	8000	0.052	0	accessible_workplace
+K08	Корпоративное обучение	работник	1	4	4	productivity	-1	0	0.024	service	1.45	8	10	45000	0.044	0	training
+K09	Закрепление специалистов на селе	специалист	1	5	4	jobs	-1	0	0.008	transfer	9.5	12	1	7000	0.059	0	rural_employment
+K10	Наставничество и стажировки	стажёр	0	3	4	jobs	-1	0	0.083	service	1.05	8.5	1	30000	0.042	0	employers
+E01	Школы	учебное место	2	5	3	edu	2	1	0.11	build	42	310	40	10000	0.081	0	sites
+E02	Развитие СПО	учебное место	2	5	3	edu	3	1	0.105	build	35	185	20	7000	0.075	0	sites
+E03	Софинансирование развития вузов	место	2	7	3	edu	4	1	0.098	build	51	450	20	8500	0.064	1	university
+E04	Кампусы и общежития	место проживания	2	6	3	housing	5	1	0.033	build	30	285	20	8500	0.062	0	sites
+E05	Студенческие стипендии	студент/год	0	2	3	edu	-1	0	0.0005	transfer	0.77	6	1	65000	0.037	0	student
+E06	Привлечение преподавателей	преподаватель	1	5	3	edu	-1	0	0.009	transfer	9.2	14	1	9000	0.055	0	teacher_posts
+E07	Молодёжные научные лаборатории	лаборатория	2	7	3	tech	-1	0	8	equipment	310	58	1	100	0.050	0	research_partners
+E08	Молодёжное предпринимательство	проект	1	4	10	jobs	-1	0	0.04	service	6.5	12	1	3000	0.049	0	competition
+E09	Трудоустройство выпускников	выпускник	0	3	3	jobs	-1	0	0.017	service	0.66	10	1	35000	0.057	0	employers
+E10	Допобразование и молодёжные центры	участник	2	10	10	culture	-1	0	0.039	service	0.48	18	20	120000	0.046	0	providers
+I01	Стимулирование строительства жилья	м²	2	5	7	housing	0	1	0.0015	cofinance	0.38	150	100	350000	0.078	0	sites
+I02	Арендное жильё	квартира	1	4	7	housing	0	48	0.035	build	110	110	1	10000	0.071	0	sites
+I03	Расселение аварийного жилья	м²	2	5	7	housing	0	1	0.0011	cofinance	1.28	115	100	160000	0.073	0	emergency_register
+I04	Модернизация ЖКХ	км	2	7	7	housing	10	1	0.24	build	420	210	1	2000	0.075	0	utilities
+I05	Благоустройство	объект	1	4	7	culture	-1	0	1.8	build	420	45	1	400	0.047	0	sites
+I06	Общественный транспорт	единица	1	3	8	transport	8	1	2.8	equipment	198	90	1	2400	0.064	0	transit
+I07	Региональные и местные дороги	км	2	6	8	transport	7	1	0.3	build	1370	220	1	1700	0.081	0	road_authority
+I08	Комплексное развитие сельских территорий	населённый пункт	2	7	9	housing	10	1.8	5	build	1700	210	1	100	0.057	0	municipal_agreement
+I09	Инженерная инфраструктура под застройку	га	2	6	7	housing	10	0.38	0.55	build	195	125	1	1700	0.065	0	utilities
+I10	Комплексное развитие малых городов	город	3	10	7	housing	10	4.2	10	cofinance	5300	315	1	40	0.060	0	municipal_agreement
+G01	Поддержка МСП	предприятие	1	4	5	productivity	-1	0	0.065	service	7.5	24	1	12000	0.058	0	competition
+G02	Промышленные парки	га	3	7	6	productivity	10	0.4	0.54	build	264	410	5	1200	0.070	0	sites
+G03	Софинансирование инвестпроектов	проект	2	7	5	productivity	-1	0	1.8	cofinance	540	125	1	480	0.072	0	investment_contract
+G04	Региональные налоговые льготы	1 млн руб. выпадающих доходов	1	5	0	productivity	-1	0	0.001	revenue	14.285714285714286	18	1	18000	0.045	0	tax_law
+G05	Льготное финансирование	1 млн руб. основного долга	1	5	0	productivity	-1	0	0.008	credit	2.5714285714285716	25	1	45000	0.052	0	finance_intermediary
+G06	Повышение производительности	предприятие	1	4	5	productivity	-1	0	0.18	service	12.5	35	1	1800	0.074	0	competition
+G07	Социальные предприятия	предприятие	1	3	5	jobs	-1	0	0.041	service	5.9	16	1	4800	0.045	0	competition
+G08	Территориальные кластеры	кластер	3	10	5	productivity	-1	0	12	cofinance	1020	122	1	32	0.055	0	industry_partners
+G09	Технологические стартапы	проект	2	7	6	tech	-1	0	0.12	service	20	40	1	1700	0.059	0	competition
+G10	Экономика малых городов	проект	2	7	5	jobs	-1	0	1.4	cofinance	185	45	1	450	0.048	0	municipal_agreement
+M01	Привлечение специалистов	специалист	0	3	4	migration	-1	0	0.035	transfer	3.6	11	1	15000	0.061	0	employers
+M02	Компенсация переезда	семья	0	2	4	migration	-1	0	0.010	transfer	1.9	8	1	26000	0.048	0	relocation
+M03	Служебное жильё	квартира	1	4	7	housing	0	43	0.028	build	94	94	1	6000	0.058	0	sites
+M04	Содействие переселению соотечественников	семья	1	4	4	migration	-1	0	0.041	service	2.75	19	1	15000	0.049	1	resettlement_program
+M05	Организованный набор иностранных работников в рамках федеральных правил	работник	0	2	4	migration	-1	0	0.028	service	1.05	17	1	35000	0.055	1	foreign_employment
+M06	Языковая и социальная адаптация	участник	1	4	4	migration	-1	0	0.045	service	0.66	11	10	45000	0.040	0	voluntary_services
+M07	Миграционные сервисы совместно с федеральными ведомствами	клиент	1	3	11	governance	-1	0	0.009	service	0.27	47	10	90000	0.038	1	federal_partners
+M08	Привлечение иностранных студентов	студент	1	5	3	edu	-1	0	0.036	service	2.7	25	5	20000	0.049	1	university
+M09	Закрепление выпускников и иностранных специалистов при законных основаниях	специалист	1	5	4	migration	-1	0	0.027	service	2.9	14	1	28000	0.058	1	foreign_employment
+M10	Возвратная миграция жителей	семья	1	4	4	migration	-1	0	0.021	transfer	3.3	14.5	1	16000	0.049	0	relocation
+M11	Межрегиональная подготовка кадров	работник	1	5	4	jobs	-1	0	0.052	service	2.4	16	5	26000	0.045	0	regional_agreement
+M12	Обустройство и трудоустройство вынужденных переселенцев	семья	0	3	4	migration	-1	0	0.085	service	4.7	29	1	25000	0.048	0	displacement_program
+TR01	Железные дороги	км	3	8	8	transport	7	1	0.57	cofinance	4300	820	1	250	0.065	1	federal_assets
+TR02	Пригородное сообщение	маршрут	1	4	8	transport	8	1.3	22	equipment	1200	155	1	65	0.054	0	transit
+TR03	Транспортные узлы	объект	2	6	8	transport	8	3	18	build	7800	445	1	35	0.059	0	sites
+TR04	Аэропорты	объект	3	9	8	transport	8	6	52	cofinance	18000	1750	1	9	0.045	1	federal_assets
+TR05	Логистические центры	объект	2	6	8	transport	8	1.5	27	cofinance	4600	355	1	50	0.061	0	sites
+TR06	Цифровизация транспорта	система	1	4	8	tech	-1	0	11	equipment	380	45	1	75	0.036	0	data_access
+TR07	Безопасность транспорта	объект	1	5	8	transport	-1	0	3.5	equipment	175	28	1	650	0.038	0	transit
+EC01	Обращение с отходами	1000 т/год мощности	2	6	9	ecology	10	0.5	1.5	build	430	175	1	270	0.054	0	environmental_permit
+EC02	Очистные сооружения	1000 м³/сутки мощности	3	7	9	ecology	10	0.8	3.5	build	1700	320	1	130	0.065	0	environmental_permit
+EC03	Снижение выбросов	установка	2	6	9	ecology	-1	0	5	cofinance	365	115	1	380	0.049	0	industry_partners
+EC04	Рекультивация	га	2	7	9	ecology	-1	0	0.8	build	290	95	1	750	0.042	0	environmental_permit
+EC05	Лесовосстановление	га	3	10	9	ecology	-1	0	0.028	service	0.67	25	5	35000	0.034	0	environmental_permit
+EC06	Экологический мониторинг	пост	1	4	9	ecology	-1	0	1.3	equipment	143	36	1	230	0.035	0	public_provider
+EC07	Водные ресурсы	объект	2	7	9	ecology	10	1.5	8	build	1380	240	1	120	0.047	0	water_agreement
+HT01	Медицинские исследования	проект	2	7	2	tech	-1	0	7	service	390	59	1	65	0.047	0	research_partners
+HT02	Медицинские изделия	проект внедрения	1	5	2	health	-1	0	5.5	equipment	245	42	1	200	0.053	0	medical_devices
+HT03	Диагностика	диагностический кабинет	1	4	2	health	6	14	3	equipment	250	38	1	260	0.063	0	medical_provider
+HT04	Персонализированная медицина	пациент	2	6	2	health	-1	0	0.021	service	1.75	40	10	28000	0.046	0	medical_provider
+HT05	Гражданские биотехнологии в здравоохранении	проект оценки технологии	2	7	2	tech	-1	0	6	service	285	55	1	42	0.037	0	research_partners
+HT06	Внедрение препаратов	пациент	2	6	2	health	-1	0	0.013	service	3.95	38	10	25000	0.045	0	medical_provider
+HT07	Реабилитационные технологии	кабинет	1	5	2	health	6	10	4	equipment	192	35	1	290	0.051	0	medical_devices
+DT01	Доступ к интернету	населённый пункт	2	6	11	tech	-1	0	1.6	build	171	85	1	800	0.057	0	digital_agreement
+DT02	Электронные государственные услуги	услуга	1	4	11	governance	-1	0	3.2	service	73	34	1	120	0.051	0	data_access
+DT03	Внедрение ИИ	проект	1	5	11	tech	-1	0	5.2	service	156	63	1	190	0.053	0	data_access
+DT04	Подготовка ИТ-кадров	обучающийся	1	5	11	edu	-1	0	0.051	service	1.65	12	10	35000	0.045	0	training
+DT05	Внедрение отечественного ПО	организация	1	4	11	tech	-1	0	0.56	equipment	58	21	1	5000	0.044	0	digital_agreement
+DT06	Информационная безопасность	информационная система	1	5	11	governance	-1	0	2.1	service	110	41	1	450	0.042	0	data_access
+DT07	Платформы данных	платформа	2	6	11	governance	-1	0	14	equipment	730	135	1	25	0.047	0	data_access
+TO01	Гостиницы	номер	2	6	10	culture	-1	0	0.21	cofinance	32	155	10	5000	0.049	0	investment_contract
+TO02	Туристические маршруты	маршрут	1	4	10	culture	-1	0	2.1	service	108	28	1	220	0.034	0	municipal_agreement
+TO03	Туристические кластеры	кластер	3	8	10	culture	10	3.7	16	build	2100	289	1	30	0.054	0	sites
+TO04	Туристические события	событие	0	3	10	culture	-1	0	4.7	service	93	19	1	210	0.032	0	municipal_agreement
+TO05	Санатории	место	2	6	10	health	6	1	0.52	cofinance	65	155	10	3200	0.039	0	medical_provider
+TO06	Кадры гостеприимства	обучающийся	1	4	10	jobs	-1	0	0.041	service	0.89	8	10	30000	0.032	0	training
+TO07	Продвижение региона	кампания	0	3	10	culture	-1	0	3.3	service	97	22	1	70	0.030	0	public_provider
+EX01	Экспортные консультации	предприятие	0	3	5	productivity	-1	0	0.052	service	1.52	13	1	8000	0.033	0	competition
+EX02	Экспортная сертификация	сертификат	1	3	5	productivity	-1	0	0.075	service	4.5	10	1	2500	0.038	0	export_compliance
+EX03	Экспортные выставки	предприятие	1	4	5	productivity	-1	0	0.094	service	3.22	24	1	1000	0.031	0	export_compliance
+EX04	Экспортная логистика	партия	1	4	8	transport	-1	0	0.012	transfer	4.8	18	1	12000	0.039	0	export_compliance
+EX05	Экспортные партнёрства	соглашение	2	5	5	productivity	-1	0	2.1	service	64	34	1	80	0.035	1	external_agreement
+EX06	Поддержка экспортёров	предприятие	1	5	5	productivity	-1	0	0.085	service	7.9	19	1	9200	0.047	0	export_compliance
+EX07	Электронная торговля	предприятие	1	4	5	tech	-1	0	0.083	service	2.5	14	1	15000	0.042	0	export_compliance
+UA01	Гражданское производство БАС	проект	2	7	6	tech	-1	0	10	cofinance	780	110	1	70	0.056	0	industry_partners
+UA02	Испытательные центры гражданских БАС	центр	3	7	6	tech	-1	0	17	build	4400	260	1	20	0.046	1	aviation_clearance
+UA03	Подготовка кадров для гражданских БАС	обучающийся	1	5	6	edu	-1	0	0.061	service	1.85	16	10	15000	0.041	0	training
+UA04	Гражданские БАС для АПК	предприятие	1	5	9	productivity	-1	0	0.17	equipment	17	25	1	3000	0.042	1	aviation_clearance
+UA05	Мониторинг инфраструктуры с БАС	100 км/год обследований	1	5	6	governance	-1	0	0.58	service	12	35	1	500	0.035	1	aviation_clearance
+UA06	Гражданская логистика с БАС	маршрут	2	6	8	transport	-1	0	4.5	equipment	140	64	1	60	0.032	1	aviation_clearance
+UA07	Гражданские исследования БАС	проект	2	7	6	tech	-1	0	5.4	service	238	53	1	100	0.040	0	research_partners
+NE01	Модернизация энергетики	МВт	3	8	6	tech	9	1	1.2	cofinance	1400	475	1	450	0.055	1	federal_assets
+NE02	Энергетические исследования	проект	2	7	6	tech	-1	0	8	service	315	68	1	90	0.044	0	research_partners
+NE03	Кадры для энергетики	обучающийся	1	5	6	edu	-1	0	0.073	service	2.1	14	10	16000	0.035	0	training
+NE04	Энергоэффективность	здание	1	6	7	ecology	-1	0	0.22	cofinance	58	62	1	3800	0.049	0	utilities
+NE05	Энергетические накопители	МВт·ч мощности по хранению	2	7	6	tech	9	0.35	0.06	equipment	495	198	1	1800	0.047	0	utilities
+NE06	Энергетическое машиностроение	проект	2	7	6	productivity	-1	0	14	cofinance	1240	185	1	80	0.050	0	industry_partners
+NE07	Энергетическая инфраструктура	МВт	3	9	6	tech	9	1	1.6	build	1630	500	1	500	0.053	1	federal_assets
+MC01	Химические производства	проект	3	8	6	productivity	-1	0	24	cofinance	2800	310	1	60	0.048	0	environmental_permit
+MC02	Химические лаборатории	лаборатория	2	6	6	tech	-1	0	7.2	equipment	430	73	1	75	0.044	0	research_partners
+MC03	Новые материалы	проект	2	7	6	tech	-1	0	9	service	480	86	1	105	0.049	0	research_partners
+MC04	Опытные химико-технологические линии	линия	2	7	6	tech	-1	0	13	cofinance	1050	130	1	75	0.054	0	environmental_permit
+MC05	Кадры для отрасли материалов и химии	обучающийся	1	5	6	edu	-1	0	0.071	service	1.95	15	10	14000	0.035	0	training
+MC06	Кластеры материалов и химии	кластер	3	9	6	productivity	10	4.5	24	build	3700	365	1	24	0.049	0	environmental_permit
+MC07	Переработка сырья	линия	2	7	6	productivity	-1	0	16	cofinance	1180	140	1	85	0.046	0	environmental_permit
+TM01	Производство транспортных средств	проект	3	7	6	productivity	-1	0	38	cofinance	2520	260	1	60	0.054	0	industry_partners
+TM02	Производство комплектующих	линия	2	6	6	productivity	-1	0	16	cofinance	870	110	1	145	0.050	0	industry_partners
+TM03	Модернизация транспортных производств	проект	2	7	6	productivity	-1	0	15	equipment	710	120	1	190	0.052	0	industry_partners
+TM04	Транспортные испытательные центры	центр	3	8	6	tech	-1	0	18	build	2500	410	1	24	0.042	0	sites
+TM05	Транспортный инжиниринг	проект	2	6	6	tech	-1	0	7.5	service	285	60	1	120	0.046	0	industry_partners
+TM06	Кадры для транспортной промышленности	обучающийся	1	5	6	edu	-1	0	0.064	service	1.78	12	10	17000	0.036	0	training
+TM07	Сервис транспортных средств	пункт	1	5	6	transport	-1	0	8	equipment	275	49	1	200	0.041	0	industry_partners
+AU01	Роботизация	роботизированная ячейка	1	6	6	productivity	-1	0	1.5	equipment	240	58	1	950	0.061	0	industry_partners
+AU02	Станки	станок	1	5	6	productivity	-1	0	0.78	equipment	185	42	1	1250	0.052	0	industry_partners
+AU03	Автоматизация	линия	2	6	6	productivity	-1	0	3.5	equipment	410	85	1	480	0.056	0	industry_partners
+AU04	Промышленное ПО	предприятие	1	5	6	tech	-1	0	1.5	service	95	36	1	1500	0.050	0	data_access
+AU05	Инженерные центры производства	центр	2	7	6	tech	-1	0	16	build	1980	240	1	48	0.045	0	sites
+AU06	Кадры в автоматизации	обучающийся	1	5	6	edu	-1	0	0.070	service	1.92	13	10	19000	0.038	0	training
+AU07	Внедрение средств производства	предприятие	1	6	6	productivity	-1	0	3.4	cofinance	245	67	1	850	0.048	0	industry_partners
+FS01	Селекция сельскохозяйственных культур	программа	2	8	9	tech	-1	0	7.5	service	310	60	1	80	0.043	0	research_partners
+FS02	Семена	100 га посевов	1	5	9	productivity	-1	0	0.22	cofinance	19	30	1	2200	0.041	0	agro_providers
+FS03	Агротехнологии	хозяйство	1	6	9	tech	-1	0	1.5	equipment	84	40	1	1200	0.049	0	agro_providers
+FS04	Ветеринарные технологии	ветеринарный пункт	1	5	9	productivity	-1	0	3.6	equipment	205	64	1	240	0.044	0	agro_providers
+FS05	Модернизация АПК	предприятие	2	7	9	productivity	-1	0	11	cofinance	980	137	1	180	0.054	0	industry_partners
+FS06	Переработка продовольственного сырья	линия	2	7	9	productivity	-1	0	8	cofinance	759	108	1	160	0.048	0	environmental_permit
+FS07	Агрообразование	обучающийся	1	5	9	edu	-1	0	0.065	service	1.62	12	10	17000	0.036	0	training
+BE01	Гражданские биопредприятия	проект	3	8	6	productivity	-1	0	21	cofinance	1880	240	1	60	0.049	0	environmental_permit
+BE02	Биоматериалы	проект	2	7	6	tech	-1	0	8.3	service	397	77	1	90	0.046	0	research_partners
+BE03	Переработка биосырья	линия	2	7	6	ecology	-1	0	12	cofinance	1130	125	1	160	0.048	0	environmental_permit
+BE04	Исследования для биоэкономики	проект	2	7	6	tech	-1	0	7	service	307	60	1	98	0.043	0	research_partners
+BE05	Опытные производства для биоэкономики	производство	3	8	6	tech	-1	0	16	build	1730	205	1	65	0.047	0	environmental_permit
+BE06	Кадры для биоэкономики	обучающийся	1	5	6	edu	-1	0	0.062	service	1.87	16	10	12500	0.034	0	training
+BE07	Внедрение технологий биоэкономики	предприятие	2	7	6	productivity	-1	0	4.6	cofinance	283	69	1	220	0.048	0	industry_partners
+SP01	Спутниковые данные	региональный набор данных	1	5	11	governance	-1	0	2.2	service	105	33	1	85	0.039	0	data_access
+SP02	Космическое машиностроение	гражданский проект	3	9	6	tech	-1	0	33	cofinance	2570	370	1	45	0.048	1	federal_assets
+SP03	Космические исследования	гражданский проект	2	8	6	tech	-1	0	9.5	service	415	82	1	90	0.044	0	research_partners
+SP04	Дистанционное зондирование	региональная система	2	6	11	ecology	-1	0	8.5	equipment	387	91	1	47	0.043	0	data_access
+SP05	Кадры для космической отрасли	обучающийся	1	5	6	edu	-1	0	0.075	service	2.22	16	10	9000	0.034	0	training
+SP06	Наземная космическая инфраструктура	объект	3	9	6	tech	-1	0	25	build	3480	420	1	22	0.046	1	federal_assets
+SP07	Гражданские космические сервисы	сервис	1	5	11	tech	-1	0	4.7	service	151	52	1	105	0.040	0	data_access
