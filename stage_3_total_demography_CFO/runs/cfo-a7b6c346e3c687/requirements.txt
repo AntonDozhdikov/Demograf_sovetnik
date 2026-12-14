@@ -1,0 +1,13 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+pyarrow>=17
+openpyxl>=3.1
+requests>=2.31
+psutil>=5.9
+torch>=2.6,<3
+safetensors>=0.8
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+huggingface-hub==2.7.0
+bitsandbytes==0.51.0; platform_system=="Linux"

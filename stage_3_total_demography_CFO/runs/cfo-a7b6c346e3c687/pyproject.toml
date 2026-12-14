@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "total-demography"
+version = "2.0.0"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "torch>=2.6", "safetensors>=0.8", "requests>=2.31"]
+
+[tool.setuptools]
+packages = ["total_demography"]
+
+[tool.setuptools.package-data]
+total_demography = ["*.tsv", "*.json", "*.yaml"]
